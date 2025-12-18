@@ -186,6 +186,7 @@ This might be helpful for cold emailing advisors for internships and prospective
 * [CS PhD Stipends and living costs across US universities](csstipendrankings.org)
 * [CS PhD recruiting networking event 2021](https://phd-recruiting.com/) -- has been happening from two years.
 * [Largest dataset on CS academia including Professor placements, rankings, conference outcomes/awards, faculty hiring trends, and PhD stipends by Jeff Huang's team (HCI, Brown)](https://jeffhuang.com/computer-science-open-data/). Summary by [Jina Yoon](https://twitter.com/jinayoon_/status/1514658265564520485?s=20&t=dVAuPk3jhok26yef_Ot2EA), raw data available at [Drafty](https://t.co/D1G7hxttrT), and four rankings line up at [CS Open Rankings](https://drafty.cs.brown.edu/csopenrankings/)
+* [AI Conference Deadline](https://www.aiconferenceddl.com/) -- AI/ML conference deadline tracker
 
 ### Financial Aid
 * [CS PhD application fee waivers](https://github.com/KaiserWhoLearns/CS-PhD-Application-fee-waivers)
